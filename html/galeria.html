@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Subir Fotos y Videos</title>
+<link rel="stylesheet" href="../css/estilos.css">
+</head>
+
+<body>
+
+<header>
+
+<h1>GameReviews</h1>
+
+<nav>
+<ul>
+<li><a href="index.html">Inicio</a></li>
+<li><a href="nosotros.html">Nosotros</a></li>
+<li><a href="servicios.html">Servicios</a></li>
+<li><a href="contactanos.html">Contáctanos</a></li>
+<li><a href="galeria.html">Subir Contenido</a></li>
+</ul>
+</nav>
+
+</header>
+
+<main>
+
+<section class="contenido">
+
+<h2>Sube tus fotos y videos de videojuegos</h2>
+
+<p>Puedes compartir capturas de pantalla, clips de gameplay o momentos épicos.</p>
+
+<form action="subir.php" method="post" enctype="multipart/form-data">
+
+<label>Subir imágenes</label>
+<input type="file" name="imagenes[]" accept="image/*" multiple>
+
+<label>Subir videos</label>
+<input type="file" name="videos[]" accept="video/*" multiple>
+
+<button type="submit">Subir contenido</button>
+
+</form>
+
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 GameReviews</p>
+</footer>
+
+</body>
+</html>
